@@ -104,7 +104,20 @@
         "ask_resume_state": "Sizda avvalgi tugallanmagan sessiya bor ({cycle}-sikl). Uni davom ettirishni xohlaysizmi?",
         "ask_start_break_short": "Ajoyib! {minutes} daqiqa qisqa tanaffus qilishni xohlaysizmi?",
         "ask_start_break_long": "Super! {minutes} daqiqa katta tanaffus qilishni xohlaysizmi?",
-        "ask_start_work": "Dam olib bo'ldingizmi? {cycle}-sikl pomodoroni boshlaymizmi?"
+        "ask_start_work": "Dam olib bo'ldingizmi? {cycle}-sikl pomodoroni boshlaymizmi?",
+        "best_hour_unknown": "Hali noma'lum",
+        "edit_task": "Tahrirlash",
+        "delete_task": "O'chirish",
+        "confirm_delete_task": "Ushbu vazifani o'chirishni xohlaysizmi?",
+        "error_positive_number": "Vaqtlar va sikllar soni 0 dan katta bo'lishi kerak!",
+        "saved_msg_timer_running": "Sozlamalar saqlandi. Til va shrift o'zgarishi taymer to'xtagandan keyin qo'llanadi.",
+        "select_alarm_btn": "🔔 Budilnik Tanlash",
+        "default_alarm_label": "Klassik Tring Budilnik",
+        "current_alarm_label": "Budilnik:",
+        "minimize_to_tray": "Yopganda Tray'ga yig'ish",
+        "tray_open": "Oynani ochish",
+        "tray_toggle_timer": "Taymerni Boshlash / To'xtatish",
+        "tray_exit": "To'liq chiqish"
     },
     "ru": {
         "login_title": "🍅 Pomodoro Pro",
@@ -211,7 +224,20 @@
         "ask_resume_state": "У вас есть незаконченная сессия ({cycle}-й цикл). Хотите продолжить?",
         "ask_start_break_short": "Отлично! Хотите сделать короткий перерыв на {minutes} минут?",
         "ask_start_break_long": "Супер! Хотите сделать длинный перерыв на {minutes} минут?",
-        "ask_start_work": "Отдохнули? Начинаем {cycle}-й цикл помодоро?"
+        "ask_start_work": "Отдохнули? Начинаем {cycle}-й цикл помодоро?",
+        "best_hour_unknown": "Пока неизвестно",
+        "edit_task": "Изменить",
+        "delete_task": "Удалить",
+        "confirm_delete_task": "Вы уверены, что хотите удалить эту задачу?",
+        "error_positive_number": "Время и количество циклов должны быть больше 0!",
+        "saved_msg_timer_running": "Настройки сохранены. Изменение языка и шрифта применится после остановки таймера.",
+        "select_alarm_btn": "🔔 Выбрать Будильник",
+        "default_alarm_label": "Классический Звонок",
+        "current_alarm_label": "Будильник:",
+        "minimize_to_tray": "Сворачивать в трей при закрытии",
+        "tray_open": "Открыть окно",
+        "tray_toggle_timer": "Старт / Пауза таймера",
+        "tray_exit": "Выйти полностью"
     },
     "en": {
         "login_title": "🍅 Pomodoro Pro",
@@ -318,6 +344,19 @@
         "ask_resume_state": "You have an unfinished session (Cycle {cycle}). Do you want to resume?",
         "ask_start_break_short": "Great job! Do you want to take a {minutes}-minute short break?",
         "ask_start_break_long": "Awesome! Do you want to take a {minutes}-minute long break?",
-        "ask_start_work": "Rested? Shall we start Pomodoro cycle {cycle}?"
+        "ask_start_work": "Rested? Shall we start Pomodoro cycle {cycle}?",
+        "best_hour_unknown": "Not enough data",
+        "edit_task": "Edit",
+        "delete_task": "Delete",
+        "confirm_delete_task": "Are you sure you want to delete this task?",
+        "error_positive_number": "Times and cycle count must be greater than 0!",
+        "saved_msg_timer_running": "Settings saved. Language and font changes will apply once the timer stops.",
+        "select_alarm_btn": "🔔 Select Alarm",
+        "default_alarm_label": "Classic Bell Alarm",
+        "current_alarm_label": "Alarm:",
+        "minimize_to_tray": "Minimize to System Tray on close",
+        "tray_open": "Open Pomodoro Pro",
+        "tray_toggle_timer": "Start / Pause Timer",
+        "tray_exit": "Exit"
     }
 }

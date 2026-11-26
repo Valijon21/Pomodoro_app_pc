@@ -1,4 +1,6 @@
 import os
+import re
+from typing import List
 from config import logger
 
 # Biz endi dasturda saytlarni "hosts" fayli orqali bloklamaymiz, 
@@ -32,7 +34,7 @@ def unblock_websites(sites_string):
 
 import re
 
-def extract_keywords(blocked_sites: str) -> list[str]:
+def extract_keywords(blocked_sites: str) -> List[str]:
     """
     Kiritilgan durlardan sayt kalit so'zlarini xavfsiz ajratib olish moduli.
     Misol uchun: 'youtube.com, http://t.me/durov' -> ['youtube', 't.me']

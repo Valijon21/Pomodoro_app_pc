@@ -43,17 +43,20 @@ class LoginView(ctk.CTkFrame):
         if not username or not password:
             messagebox.showwarning(get_text("warning"), get_text("login_warn_empty"), parent=self.winfo_toplevel())
             return
-            
-        # First try to verify
-        user = verify_user(username, password)
-        if user:
-            self.on_login_success(user)
+
+        from database import user_exists
+        if user_exists(username):
+            user = verify_user(username, password)
+            if user:
+                self.on_login_success(user)
+            else:
+                messagebox.showerror(get_text("error"), get_text("login_error"), parent=self.winfo_toplevel())
         else:
-            # Let's try creating a new user
             success = create_user(username, password)
             if success:
                 messagebox.showinfo(get_text("success"), get_text("login_success"), parent=self.winfo_toplevel())
                 new_user = verify_user(username, password)
-                self.on_login_success(new_user)
+                if new_user:
+                    self.on_login_success(new_user)
             else:
                 messagebox.showerror(get_text("error"), get_text("login_error"), parent=self.winfo_toplevel())

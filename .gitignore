@@ -9,3 +9,5 @@ pomodoro.log
 .DS_Store
 .vscode/
 .idea/
+build/
+dist/

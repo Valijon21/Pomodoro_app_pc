@@ -3,6 +3,9 @@ matplotlib
 tkcalendar
 pygetwindow
 python-dotenv
-win10toast
+winotify
+pystray
 uiautomation
 pyautogui
+pygame
+
